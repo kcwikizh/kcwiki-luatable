@@ -64072,9 +64072,7 @@ d.equipDataTb = {
 				["对空"] = 1,
 				["回避"] = 1
 			}
-		},
-		["日文Wiki"] = "https://wikiwiki.jp/kancolle/F4U-4",
-		["英文Wiki"] = "https://en.kancollewiki.net/F4U-4"
+		}
 	},
 	["475"] = {
 		["ID"] = 475,
