@@ -36156,6 +36156,35 @@ k.EquipUpdateTb = {
 		["JA_Wiki"] = "https://wikiwiki.jp/kancolle/14cm%E9%80%A3%E8%A3%85%E7%A0%B2%E6%94%B9",
 		["EN_Wiki"] = "https://en.kancollewiki.net/14cm_Twin_Gun_Mount_Kai"
 	},
+	["311"] = {
+		["id"] = 311,
+		["no"] = "No.311",
+		["item_name"] = {
+			["zh"] = "二式陆上侦察机",
+			["ja"] = "二式陸上偵察機"
+		},
+		["item_type"] = "陸上偵察機",
+		["item_intro"] = "十三試陸戦として開発された双発陸上戦闘機。双発遠距離戦闘機開発としては成功しなかった本機を、偵察機として正式採用したのが、この「二式陸偵」です。ラバウルに展開した本機が後に現地改修され、20㎜斜銃2挺を装備、ラバウルや本土防空戦で大型爆撃機相手に奮戦した、あの夜間戦闘機「月光」が誕生しました。",
+		["item_stat"] = {
+			["火力"] = "",
+			["雷装"] = "",
+			["爆装"] = "",
+			["対空"] = "+3",
+			["対潜"] = "",
+			["索敵"] = "+8",
+			["命中"] = "+2",
+			["回避"] = "",
+			["戦闘行動半径"] = "8"
+		},
+		["item_equip"] = {
+			["基地航空隊"] = 1
+		},
+		["equip_ships"] = {
+			"-"
+		},
+		["JA_Wiki"] = "https://wikiwiki.jp/kancolle/%E4%BA%8C%E5%BC%8F%E9%99%B8%E4%B8%8A%E5%81%B5%E5%AF%9F%E6%A9%9F",
+		["EN_Wiki"] = "https://en.kancollewiki.net/Type_2_Land-based_Reconnaissance_Aircraft"
+	},
 	["312"] = {
 		["id"] = 312,
 		["no"] = "No.312",

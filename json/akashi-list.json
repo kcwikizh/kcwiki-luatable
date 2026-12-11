@@ -36155,6 +36155,35 @@
       "item_type": "中口径主砲",
       "no": "No.310"
     },
+    "311": {
+      "EN_Wiki": "https://en.kancollewiki.net/Type_2_Land-based_Reconnaissance_Aircraft",
+      "JA_Wiki": "https://wikiwiki.jp/kancolle/%E4%BA%8C%E5%BC%8F%E9%99%B8%E4%B8%8A%E5%81%B5%E5%AF%9F%E6%A9%9F",
+      "equip_ships": [
+        "-"
+      ],
+      "id": 311,
+      "item_equip": {
+        "基地航空隊": 1
+      },
+      "item_intro": "十三試陸戦として開発された双発陸上戦闘機。双発遠距離戦闘機開発としては成功しなかった本機を、偵察機として正式採用したのが、この「二式陸偵」です。ラバウルに展開した本機が後に現地改修され、20㎜斜銃2挺を装備、ラバウルや本土防空戦で大型爆撃機相手に奮戦した、あの夜間戦闘機「月光」が誕生しました。",
+      "item_name": {
+        "ja": "二式陸上偵察機",
+        "zh": "二式陆上侦察机"
+      },
+      "item_stat": {
+        "命中": "+2",
+        "回避": "",
+        "対潜": "",
+        "対空": "+3",
+        "戦闘行動半径": "8",
+        "火力": "",
+        "爆装": "",
+        "索敵": "+8",
+        "雷装": ""
+      },
+      "item_type": "陸上偵察機",
+      "no": "No.311"
+    },
     "312": {
       "EN_Wiki": "https://en.kancollewiki.net/Type_2_Land-based_Reconnaissance_Aircraft_%28Skilled%29",
       "JA_Wiki": "https://wikiwiki.jp/kancolle/%E4%BA%8C%E5%BC%8F%E9%99%B8%E4%B8%8A%E5%81%B5%E5%AF%9F%E6%A9%9F%28%E7%86%9F%E7%B7%B4%29",
